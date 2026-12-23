@@ -241,7 +241,7 @@
       border: 3px solid #47775f;
       border-radius: 7px;
       background:
-        radial-gradient(ellipse at 75% 53%, #fff8cc 0 7%, transparent 7.5%),
+        radial-gradient(ellipse at 75% 53%, #5d9b60 0 18%, transparent 18.5%),
         radial-gradient(ellipse at 22% 94%, #5d9b60 0 18%, transparent 18.5%),
         radial-gradient(ellipse at 82% 100%, #72b65e 0 20%, transparent 20.5%),
         linear-gradient(#c0e8f4 0 52%, #d6efba 52% 100%);
@@ -477,14 +477,20 @@
       filter: grayscale(.8) drop-shadow(0 2px 2px #31574588);
     }
     .battle-sprite.party-sprite {
-      left: 24%;
-      bottom: 8px;
+      left: 22%;
+      top: 94%;
+      right: auto;
+      bottom: auto;
+      transform: translate(-50%, -100%);
       width: 150px;
       height: 170px;
     }
     .battle-sprite.wild-sprite {
-      top: 30px;
-      right: 21%;
+      left: 75%;
+      top: 53%;
+      right: auto;
+      bottom: auto;
+      transform: translate(-50%, -100%);
       width: 145px;
       height: 165px;
     }
@@ -559,27 +565,11 @@
       .creature-card { width: 48%; padding: 8px; }
       .creature-card.player-card { right: 8px; bottom: 10px; }
       .creature-card.wild-card { top: 10px; left: 8px; }
-      .battle-sprite.embercub {
-        left: 22%;
-        bottom: 0;
-        width: 100px;
-        height: 120px;
-      }
       .battle-sprite.party-sprite {
-        left: 22%;
-        bottom: 0;
         width: 100px;
         height: 120px;
       }
       .battle-sprite.wild-sprite {
-        top: 54px;
-        right: 12%;
-        width: 100px;
-        height: 115px;
-      }
-      .battle-sprite.mossbit, .battle-sprite.pebblit, .battle-sprite.breezlet {
-        top: 54px;
-        right: 12%;
         width: 100px;
         height: 115px;
       }
@@ -755,15 +745,15 @@
         weather: "Clear skies",
         layout: [
           "###########",
-          "####psp####",
-          "####psp####",
-          "####psp####",
-          "#ppppppppp#",
-          "#pppsssppp#",
-          "e.sssssss.#",
-          "#ppppppppp#",
-          "#pppppp####",
-          "#pppppp####",
+          "#bbbpspbbb#",
+          "#bbbpspbbb#",
+          "#bbbpspbbb#",
+          "#ppppspppp#",
+          "#ppppspppp#",
+          "e....s....#",
+          "#bbppspbbb#",
+          "#bbppspbbb#",
+          "#ppppspbbb#",
           "###########"
         ],
         encounters: ["duskwing"],
@@ -772,10 +762,9 @@
           { type: "bakery", column: 2, row: 2, columns: 3, rows: 3 },
           { type: "clinic", column: 8, row: 2, columns: 3, rows: 3 },
           { type: "apartments", column: 8, row: 8, columns: 3, rows: 3 },
-          { type: "intersection", column: 5, row: 5, columns: 2, rows: 2 },
           { type: "bench", column: 2, row: 5, columns: 2, rows: 2 },
           { type: "fountain", column: 8, row: 5, columns: 2, rows: 2 },
-          { type: "storefront", column: 5, row: 8, columns: 2, rows: 2 }
+          { type: "storefront", column: 2, row: 8, columns: 2, rows: 2 }
         ]
       }
     };
